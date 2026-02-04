@@ -1,3 +1,6 @@
+# 🏥 Patient Search API
+
+> AI-Generated from JIRA Ticket SCRUM-5 using GitHub Copilot
 # Jira to Deployment Demo
 
 ## Setup
